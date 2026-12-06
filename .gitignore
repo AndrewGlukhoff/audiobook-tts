@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.env
+environment-full.yml
+
+# VSCode
+.vscode/
+
+# Conda
+.conda/
+
+# Project Output
+output/
+*.wav
+*.mp3
+
+# Input (но оставляем примеры)
+input/*
+!input/sample_chapter.txt
+
+# Models (они большие, их не надо в git)
+piper_models/
+*.onnx
+*.onnx.json
+
+# OS
+.DS_Store

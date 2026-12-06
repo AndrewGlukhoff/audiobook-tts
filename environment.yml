@@ -1,0 +1,33 @@
+name: kokoro
+channels:
+  - conda-forge
+  - defaults
+
+dependencies:
+  - python=3.11
+  - pip=26.2.2
+  - ffmpeg>=7.1
+  
+  - pip:
+      # Kokoro TTS (Mac/MLX)
+      - misaki==0.9.4
+      - mlx-audio==0.6.5
+      - phonemizer==3.6.0
+      - soundfile==0.14.0
+
+      # Silero + стресс
+      - torch==2.15.0
+      - torchaudio==2.11.1
+      - silero-stress==1.5
+      - onnxruntime==1.32.0
+      # stressonnx из dev-ветки 0.0.3a61
+      - stressonnx @ git+https://github.com/TigreGotico/stressonnx.git@dev
+      - razdel==0.5.0
+
+      # Нормализация
+      - omegaconf==2.4.0
+      - ru-normalizr==1.3.0
+      - rutextnorm==2.1.0
+
+      # Защитный pin (numpy 2.x конфликтует с ML-стеком)
+      - numpy==2.4.6
