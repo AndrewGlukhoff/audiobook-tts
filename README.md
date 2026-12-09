@@ -130,3 +130,5 @@ The pipeline consists of three sequential scripts. Below is a detailed breakdown
 
 ## 📝 Note
 The pipeline uses `ruaccent-silero` hybrid for stress placement, which balances accuracy and context-awareness. Output is optimized for Silero V5 TTS.
+
+[![Listen on SoundCloud](https://img.shields.io/badge/Listen%20on-SoundCloud-orange?logo=soundcloud&logoColor=white)](https://soundcloud.com/andrew-glukhoff/audiobook-tts-pipeline-russian)
